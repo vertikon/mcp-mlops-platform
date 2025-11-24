@@ -144,7 +144,7 @@ api/generated/go/
 
 ```go
 import (
-    mcpv1 "github.com/vertikon/mcp-hulk/api/generated/go/mcp/v1"
+    mcpv1 "github.com/vertikon/mcp-mlops-platform/api/generated/go/mcp/v1"
     "google.golang.org/grpc"
 )
 

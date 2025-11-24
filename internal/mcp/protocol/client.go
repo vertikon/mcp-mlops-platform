@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-mlops-platform/pkg/logger"
 	"go.uber.org/zap"
 )
 
@@ -113,7 +113,7 @@ func (c *StdioClient) Initialize(ctx context.Context) (*InitializeResult, error)
 			ProtocolVersion: "2024-11-05",
 			Capabilities:    make(map[string]interface{}),
 			ClientInfo: map[string]interface{}{
-				"name":    "mcp-hulk-client",
+				"name":    "mcp-mlops-platform-client",
 				"version": "1.0.0",
 			},
 		},
@@ -370,7 +370,7 @@ func (c *HTTPClient) Initialize(ctx context.Context) (*InitializeResult, error) 
 			ProtocolVersion: "2024-11-05",
 			Capabilities:    make(map[string]interface{}),
 			ClientInfo: map[string]interface{}{
-				"name":    "mcp-hulk-client",
+				"name":    "mcp-mlops-platform-client",
 				"version": "1.0.0",
 			},
 		},

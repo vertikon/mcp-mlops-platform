@@ -1,4 +1,4 @@
-# 📊 Relatorio de Validacao #6 - mcp-hulk
+# 📊 Relatorio de Validacao #6 - mcp-mlops-platform
 
 **Data:** 2025-11-20 16:35:34
 **Validador:** V9.4
@@ -17,9 +17,9 @@
 ## ❌ Issues Criticos
 
 5. **Codigo compila**
-   - Nao compila: # github.com/vertikon/mcp-hulk/cmd
+   - Nao compila: # github.com/vertikon/mcp-mlops-platform/cmd
 cmd\main.go:78:2: declared and not used: cacheInstance
-# github.com/vertikon/mcp-hulk/internal/mcp/protocol
+# github.com/vertikon/mcp-mlops-platform/internal/mcp/protocol
 internal\mcp\protocol\handlers.go:344:4: h.parseParams un...
    - *Sugestao:* Corrija os erros de compilacao listados
 16. **Nil Pointer Check**
